@@ -24,3 +24,11 @@ Mail kan læses på <https://mail.ghdokk1.srvitkstgweb01.itkdev.dk/>
 4. Opret gæsteadgang
 5. Send/vis app
 6. Generer test-kode
+7. Test brugerrettigheder. Opret som nedenstående roller enkeltvis og test at der tildeles tilsvarende rettigheder: 
+   * Role_Guest_admin
+   * Role_Template_admin
+   * Role_User_admin
+   * Role_Config_admin (styrer Settings) 
+   * Role_admin
+
+
