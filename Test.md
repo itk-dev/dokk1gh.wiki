@@ -11,8 +11,8 @@ Mail kan læses på <https://mail.ghdokk1.srvitkstgweb01.itkdev.dk/>
 
 ## Sms-mock
 
-* Senest sms: <https://ghdokk1.srvitkstgweb01.itkdev.dk/mock/sms/log>
-* Alle sms'er: <https://ghdokk1.srvitkstgweb01.itkdev.dk/mock/sms/log/latest>
+* Senest sms: <https://ghdokk1.srvitkstgweb01.itkdev.dk/mock/sms/log/latest>
+* Alle sms'er: <https://ghdokk1.srvitkstgweb01.itkdev.dk/mock/sms/log>
 
 ***
 
